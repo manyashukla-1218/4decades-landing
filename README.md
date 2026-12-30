@@ -2,7 +2,7 @@
 
 My own version of the [4decades.careers](https://4decades.careers) landing page, built as a frontend assignment for FinTree. The content and sections come from the current site; the layout, colours, visuals and animations are a new design.
 
-**Live demo:** [ADD_VERCEL_LINK_HERE](https://4decades-landing.vercel.app)
+**Live demo:** (https://4decades-landing.vercel.app)
 
 ## Tech stack
 
