@@ -56,6 +56,3 @@ src/
 - Sample cards and the video preview are illustrations, not real tests or videos.
 - Advisor photos are loaded from 4decades.careers.
 
-## Use of AI
-
-I used AI (Claude) to help design and write the code, which the assignment allows.
